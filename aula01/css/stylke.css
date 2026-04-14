@@ -1,0 +1,62 @@
+/* Reset básico para o menu */
+.menu-principal, .submenu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Deixa o menu principal horizontal */
+.menu-principal {
+    background-color: #28a745; /* Fundo Verde */
+    display: flex;
+    justify-content: center; /* Centraliza o menu na tela */
+}
+
+/* Estilo de cada item do menu (1º, 2º...) */
+.dropdown {
+    position: relative; /* Necessário para posicionar o submenu abaixo */
+}
+
+.dropdown > a {
+    display: block;
+    padding: 15px 25px;
+    color: white;
+    text-decoration: none;
+    font-family: sans-serif;
+    
+}
+
+.dropdown > a:hover {
+    background-color: #218838; /* Verde mais escuro no hover */
+}
+
+/* --- O SUBMENU (As Matérias) --- */
+.submenu {
+    display: none; /* Esconde as matérias por padrão */
+    position: absolute;
+    top: 100%; /* Aparece exatamente abaixo do botão */
+    left: 0;
+    background-color: white;
+    min-width: 180px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    border-radius: 0 0 5px 5px;
+    z-index: 1000;
+}
+
+.submenu li a {
+    color: #333;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    border-bottom: 1px solid #f1f1f1;
+}
+
+.submenu li a:hover {
+    background-color: #e8f5e9; /* Fundo verde clarinho no hover da matéria */
+    color: #28a745;
+}
+
+/* MOSTRAR O MENU QUANDO PASSAR O MOUSE */
+.dropdown:hover .submenu {
+    display: block;
+}
